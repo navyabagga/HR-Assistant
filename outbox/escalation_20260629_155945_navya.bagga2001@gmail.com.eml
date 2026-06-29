@@ -1,0 +1,17 @@
+Subject: [HIGH] HR Escalation =?utf-8?b?4oCU?= ESC-C4A25CE5
+From: hr-assistant@company.com
+To: navya.bagga2001@gmail.com
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+
+<h3>HR Escalation Alert</h3>
+<table border=3D"1" cellpadding=3D"6" cellspacing=3D"0">
+  <tr><td><b>Escalation ID</b></td><td>ESC-C4A25CE5</td></tr>
+  <tr><td><b>Employee ID</b></td><td>2222</td></tr>
+  <tr><td><b>Severity</b></td><td>High</td></tr>
+  <tr><td><b>Query</b></td><td>[Employee: john, ID: 2222, Email: abc@gmail.co=
+m] hr escalatiion </td></tr>
+</table>
+<p>Please review and take immediate action.</p>
